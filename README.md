@@ -48,3 +48,24 @@ ASP.NET Core MVC · Identity · Entity Framework Core · SQL Server · MailKit �
 1. Projeyi klonlayın ve Visual Studio'da açın.
 2. `Context/EmailContext.cs` içindeki bağlantı cümlesinde sunucu adını kendi SQL Server'ınıza göre düzenleyin.
 3. Package Manager Console'da veritabanını oluşturun:
+4. **SMTP ayarları** (şifre kod içinde tutulmaz): projeye sağ tık → *Manage User Secrets* ve doldurun:
+   ```json
+   {
+     "Smtp": {
+       "Username": "gonderen@gmail.com",
+       "Password": "16-karakterlik-uygulama-sifresi"
+     }
+   }
+   ```
+   Gmail için 2 adımlı doğrulamayı açıp "Uygulama şifreleri"nden şifre oluşturun (boşluksuz yazın).
+5. Projeyi çalıştırın (F5). Kayıt: `/Register/SignUp`, giriş: `/Login/SignIn`.
+
+### Örnek veri (isteğe bağlı)
+`docs/sample-data.sql` dosyası kategorileri ve örnek mesajları ekler. Önce uygulamadan bir hesap
+oluşturup e-postayı doğrulayın, ardından script'in ilk satırındaki `@me` değerini o hesabın
+e-posta adresiyle değiştirip SSMS'te çalıştırın.
+
+## Notlar
+- Kod doğrulama mailleri için çalışan bir SMTP hesabı gerekir. SMTP yoksa kayıt tamamlanmaz.
+- Profil fotoğrafları `wwwroot/uploads/profiles` altına kaydedilir.
+- İsteğe bağlı maddeler (dosya eki, CC/BCC, arşiv) kapsam dışıdır.
