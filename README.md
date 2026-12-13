@@ -36,9 +36,11 @@ M&Y Yazılım Eğitim Akademi 12. Dönem Bootcamp proje çalışmasıdır.
 
 | | |
 |---|---|
-| ![Giriş](uploads/screenshots/02-login.png) | ![Kayıt](uploads/screenshots/01-register.png) |
-| ![Gelen Kutusu](uploads/screenshots/05-inbox.png) | ![Mesaj](uploads/screenshots/06-detail.png) |
+| ![Kayıt](uploads/screenshots/01-register.png) | ![Giriş](uploads/screenshots/02-login.png) |
+| ![E-posta Doğrulama](uploads/screenshots/03-confirm.png) | ![Dashboard](uploads/screenshots/04-dashboard.png) |
+| ![Gelen Kutusu](uploads/screenshots/05-inbox.png) | ![Mesaj Detay](uploads/screenshots/06-detail.png) |
 | ![Yeni Mesaj](uploads/screenshots/07-compose.png) | ![Profil](uploads/screenshots/08-profile.png) |
+| ![Taslaklar / Çöp Kutusu](uploads/screenshots/09-drafts-trash.png) | ![404 Sayfası](uploads/screenshots/10-404.png) |
 
 ## Teknolojiler
 ASP.NET Core MVC · Identity · Entity Framework Core · SQL Server · MailKit · HtmlSanitizer · Chart.js · Bootstrap 5
