@@ -4,7 +4,7 @@ ASP.NET Core MVC, Identity, Entity Framework Core ve SQL Server ile geliştirilm
 kullanıcıya özel çalışan, veritabanı destekli e-posta yönetim sistemi.
 M&Y Yazılım Eğitim Akademi 12. Dönem Bootcamp proje çalışmasıdır.
 
-![Dashboard](docs/screenshots/04-dashboard.png)
+![Dashboard](uploads/screenshots/04-dashboard.png)
 
 ## Özellikler
 
@@ -36,9 +36,9 @@ M&Y Yazılım Eğitim Akademi 12. Dönem Bootcamp proje çalışmasıdır.
 
 | | |
 |---|---|
-| ![Giriş](docs/screenshots/02-login.png) | ![Kayıt](docs/screenshots/01-register.png) |
-| ![Gelen Kutusu](docs/screenshots/05-inbox.png) | ![Mesaj](docs/screenshots/06-detail.png) |
-| ![Yeni Mesaj](docs/screenshots/07-compose.png) | ![Profil](docs/screenshots/08-profile.png) |
+| ![Giriş](uploads/screenshots/02-login.png) | ![Kayıt](uploads/screenshots/01-register.png) |
+| ![Gelen Kutusu](uploads/screenshots/05-inbox.png) | ![Mesaj](uploads/screenshots/06-detail.png) |
+| ![Yeni Mesaj](uploads/screenshots/07-compose.png) | ![Profil](uploads/screenshots/08-profile.png) |
 
 ## Teknolojiler
 ASP.NET Core MVC · Identity · Entity Framework Core · SQL Server · MailKit · HtmlSanitizer · Chart.js · Bootstrap 5
